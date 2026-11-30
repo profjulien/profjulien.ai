@@ -128,6 +128,8 @@ footer .mark .at{color:var(--at-on-dark)}
 /* takeaways */
 .tk-head{font-family:var(--sans);font-weight:500;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin:48px 0 0}
 .tk-head + .tk-list{margin-top:16px}
+.tk .tk-line{font-family:var(--serif);font-size:clamp(19px,.5vw + 15px,23px);line-height:1.4;color:var(--ink);max-width:44em}
+.tk .tk-line s{color:var(--soft);text-decoration-thickness:.07em}
 .takeaways{padding:clamp(56px,8vw,112px) 0;border-top:1px solid var(--rule)}
 .takeaways h2,.question h2{font-size:clamp(32px,3.4vw + 12px,56px);line-height:1.06;margin-bottom:20px}
 .tk-list{list-style:none;margin:40px 0 0;padding:0;counter-reset:tk}
@@ -188,7 +190,7 @@ footer .mark .at{color:var(--at-on-dark)}
   <section class="takeaways" id="takeaways" aria-labelledby="tk-title">
     <div class="wrap">
       <h2 id="tk-title">Key takeaways</h2>
-      <h3 class="tk-head">The TLDR version of entrepreneurship</h3>
+      <h3 class="tk-head">Cheat sheet recap on first principles of startup entrepreneurship</h3>
       <ol class="tk-list" id="tk-tldr"></ol>
       <h3 class="tk-head">China, Southeast Asia and India</h3>
       <ol class="tk-list" id="tk-list"></ol>
@@ -313,16 +315,15 @@ footer .mark .at{color:var(--at-on-dark)}
       s: [['Volkswagen Group', 'https://www.volkswagen-group.com/en/articles/smart-vehicles-at-china-speed-volkswagen-develops-high-performance-ee-architecture-for-electric-vehicles-in-china-with-xpeng-18335'], ['CarNewsChina, 2026-01-29', 'https://carnewschina.com/2026/01/29/volkswagen-starts-production-of-xpeng-co-developed-cea-architecture-five-new-models-due-in-2026/']] },
   };
 
-  /* ---------- The entrepreneurship opener: Julien's own slide lines ---------- */
-  var TLDR = [
-    { h: 'Entrepreneurial skills to navigate uncertainty: courage, resourcefulness and self-discipline.',
-      p: 'The world is chaotic and unpredictable. Making money, being your own boss or changing the world are more likely to be achieved through other means.' },
-    { h: 'How do we discover a problem? Experience, observe, ask.',
-      p: 'Be a user, or become one. Watch what users do, not what you assume. Ask about their problem, not your solution. Then pick the shark over the mosquito: the more painful problem, where the solution is a must-have.' },
-    { h: 'What is initial success in entrepreneurship?',
-      p: 'Early adopters are using the solution to the point they find it indispensable and highly recommend it.' },
-    { h: 'Is entrepreneurship easy or hard?',
-      p: 'Try to make something people need, grow your courage, self-discipline and resourcefulness in the process, try again.' }
+  /* ---------- Julien's cheat sheet, set as he wrote it (2026-11-30). A string is
+     text; ['s', text] is a crossed-out word. ---------- */
+  var CHEAT = [
+    ['Entrepreneurial skills of courage, self discipline & resourcefulness are essential to navigate uncertainty in the world, your career & life. Trying a 0 to 1 journey is fast track to develop them'],
+    ['Most startups fail because they don’t address a real need. First step to avoid that is to find a problem painful enough that at least a few people facing it are trying to solve for themselves'],
+    ['Shortest path to identifying such a problem is to experience it yourself, observe it in others by putting yourself in their shoes and surface it through open-ended user interviews'],
+    ['Pick an initial problem that is painful and narrow, over one that is widespread and mundane so as to build success momentum and tackle larger problems & segments'],
+    ['To go from problem to solution, run structured experiments with minimum viable tests followed by MVPs to test most critical assumptions first and iterate on them based on experiment results'],
+    ['First milestone of real success is not ', ['s', 'product launch'], ', ', ['s', 'first customers'], ', ', ['s', 'fundraising'], ' but product market fit (i.e. strong organic usage momentum) that facilitates financing & profitable scaling']
   ];
 
   /* ---------- The six Asia takeaways: the conclusions delivered in class ---------- */
@@ -383,8 +384,9 @@ footer .mark .at{color:var(--at-on-dark)}
     }).join('') + '</ul>';
   }
 
-  document.getElementById('tk-tldr').innerHTML = TLDR.map(function (t) {
-    return '<li class="tk"><div><h3>' + esc(t.h) + '</h3><p>' + esc(t.p) + '</p></div></li>';
+  document.getElementById('tk-tldr').innerHTML = CHEAT.map(function (parts) {
+    var line = parts.map(function (x) { return typeof x === 'string' ? esc(x) : '<s>' + esc(x[1]) + '</s>'; }).join('');
+    return '<li class="tk"><div><p class="tk-line">' + line + '</p></div></li>';
   }).join('');
 
   document.getElementById('tk-list').innerHTML = TAKEAWAYS.map(function (t) {
