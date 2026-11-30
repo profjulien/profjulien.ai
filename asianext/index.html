@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asia masterclass takeaways — Prof Julien Salanave</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://profjulien.ai/asianext/">
+<meta name="description" content="After the masterclass Entrepreneurship and innovation in Asia: six key takeaways, the sources behind them, one question for your company, and how to reach Julien Salanave.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&family=Outfit:wght@300..600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --pine:#16332D; --pine-80:#3E5751; --limestone:#F2EDE3; --limestone-deep:#E7E0D2;
+  --warm-grey:#A9A296; --warm-grey-40:#D5D1C9; --sage-tint:#C6D6CB; --plum:#6B4E7D;
+  --bg:var(--limestone); --panel:var(--limestone-deep); --ink:var(--pine); --soft:var(--pine-80);
+  --rule:var(--warm-grey-40); --line:var(--warm-grey); --accent:var(--plum);
+  --on-dark:var(--limestone); --on-dark-soft:rgba(242,237,227,.72); --at-on-dark:#B69BC7;
+  --serif:Newsreader,"Palatino Linotype",Palatino,Georgia,serif;
+  --sans:Outfit,"Century Gothic",Futura,Corbel,sans-serif;
+  --gut:clamp(16px,5vw,64px); --wide:1080px; --col:740px;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:350;
+  font-size:clamp(16px,.55vw + 13.5px,19px);line-height:1.55;overflow-wrap:break-word}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--line);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3,.display{font-family:var(--serif);font-weight:400;margin:0;letter-spacing:-.01em}
+p{margin:0 0 1em}
+.wrap{max-width:var(--wide);margin:0 auto;padding:0 var(--gut)}
+.narrow{max-width:var(--col)}
+.eyebrow{font:500 13px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin:0 0 16px}
+.mark{font:400 16px/1 var(--sans);letter-spacing:.02em;color:var(--line);text-decoration:none;white-space:nowrap}
+.mark .at{color:var(--accent)}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:16px;top:12px;background:var(--pine);color:var(--limestone);padding:8px 12px;z-index:9}
+
+/* header */
+.top{border-bottom:1px solid var(--rule)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:64px}
+.top nav{display:flex;gap:28px;font-size:15px}
+.top nav a{text-decoration:none}
+.top nav a:hover{text-decoration:underline;text-decoration-color:var(--accent)}
+@media (max-width:560px){.top nav{display:none}}
+
+/* hero */
+.hero{padding:clamp(56px,9vw,128px) 0 clamp(48px,7vw,96px)}
+.hero h1{font-size:clamp(40px,5.6vw,76px);line-height:1.02;max-width:15ch}
+.hero .lede{font-size:clamp(18px,.8vw + 14px,23px);line-height:1.5;max-width:36em;margin:28px 0 0;color:var(--ink)}
+.rule220{width:220px;max-width:40%;height:2px;background:var(--pine);margin:36px 0}
+.thesis{font-family:var(--serif);font-size:clamp(24px,2.2vw + 10px,38px);line-height:1.18;color:var(--accent);max-width:24ch;margin:0 0 28px}
+.arg{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--rule)}
+.arg li{display:grid;grid-template-columns:minmax(0,16ch) minmax(0,1fr);gap:8px 32px;padding:18px 0;border-top:1px solid var(--rule);align-items:baseline}
+.arg .who{font-family:var(--serif);font-size:clamp(22px,1.2vw + 14px,30px);line-height:1.15}
+.arg .what{color:var(--soft)}
+.arg .what a{font-weight:500;color:var(--ink)}
+@media (max-width:640px){.arg li{grid-template-columns:1fr}}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;font:500 15px/1.2 var(--sans);letter-spacing:.01em;padding:13px 20px;
+  border:1px solid var(--pine);background:transparent;color:var(--ink);border-radius:0;cursor:pointer;text-decoration:none}
+.btn:hover{background:var(--panel)}
+.btn.primary{background:var(--pine);color:var(--limestone)}
+.btn.primary:hover{background:var(--pine-80)}
+.btn.quiet{border-color:transparent;padding-left:0;padding-right:0}
+.btn.quiet:hover{background:transparent;text-decoration:underline;text-decoration-color:var(--accent)}
+.btn[disabled]{opacity:.45;cursor:default}
+
+/* sources */
+.sources{padding:clamp(56px,8vw,112px) 0}
+.sources .intro{color:var(--soft);max-width:var(--col)}
+.grp{border-top:2px solid var(--pine);margin-top:36px}
+.grp summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 0}
+.grp summary::-webkit-details-marker{display:none}
+.grp summary h3{font-size:clamp(24px,1.2vw + 16px,32px);line-height:1.15}
+.grp summary .n{font:500 13px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--soft);white-space:nowrap}
+.grp summary .n::after{content:" +"}
+.grp[open] summary .n::after{content:" \2014"}
+.srclist{list-style:none;margin:0;padding:0}
+.srclist li{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:4px 32px;padding:13px 0;border-top:1px solid var(--rule)}
+.srclist .cl{font-size:16px}
+.srclist .wh{font-size:14.5px;color:var(--soft)}
+@media (max-width:720px){.srclist li{grid-template-columns:1fr}}
+
+/* work with me: the statement band */
+.work{background:var(--pine);color:var(--on-dark);padding:clamp(64px,9vw,128px) 0}
+.work .eyebrow{color:var(--on-dark-soft)}
+.work .lede{font-size:clamp(18px,.8vw + 14px,22px);max-width:34em;color:var(--on-dark)}
+.work a{text-decoration-color:rgba(242,237,227,.45)}
+.work a:hover{text-decoration-color:var(--at-on-dark)}
+.rows{margin:40px 0 0;border-top:1px solid rgba(242,237,227,.28)}
+.row{display:grid;grid-template-columns:minmax(0,14em) minmax(0,1fr);gap:6px 32px;padding:18px 0;border-bottom:1px solid rgba(242,237,227,.28);align-items:baseline}
+.row .k{font:500 13px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--on-dark-soft)}
+.row .v{font-family:var(--serif);font-size:clamp(22px,1.2vw + 14px,30px);line-height:1.2}
+.row .vsub{display:block;margin-top:6px;font:350 16px/1.45 var(--sans);color:var(--on-dark-soft)}
+@media (max-width:640px){.row{grid-template-columns:1fr}}
+footer{background:var(--pine);color:var(--on-dark-soft);font-size:14px;border-top:1px solid rgba(242,237,227,.18)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;padding-top:24px;padding-bottom:28px}
+footer .mark{color:var(--on-dark-soft)}
+footer .mark .at{color:var(--at-on-dark)}
+
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media print{
+  .top nav,.ctas{display:none!important}
+  .question,.work,footer{background:none;color:var(--pine)}
+  .grp:not([open]) .srclist{display:block}
+}
+
+/* takeaways */
+.takeaways{padding:clamp(56px,8vw,112px) 0;border-top:1px solid var(--rule)}
+.takeaways h2,.question h2{font-size:clamp(32px,3.4vw + 12px,56px);line-height:1.06;margin-bottom:20px}
+.tk-list{list-style:none;margin:40px 0 0;padding:0;counter-reset:tk}
+.tk{display:grid;grid-template-columns:64px minmax(0,1fr);gap:0 24px;padding:28px 0;border-top:1px solid var(--rule)}
+.tk::before{counter-increment:tk;content:counter(tk);font-family:var(--serif);font-size:34px;line-height:1.1;color:var(--line)}
+.tk.key::before{color:var(--accent)}
+.tk h3{font-size:clamp(24px,1.6vw + 14px,34px);line-height:1.15;margin:0 0 10px;max-width:30ch}
+.tk.key h3{color:var(--accent)}
+.tk p{color:var(--soft);max-width:40em;margin:0}
+@media (max-width:640px){.tk{grid-template-columns:36px minmax(0,1fr);gap:0 12px}.tk::before{font-size:26px}}
+.facts{list-style:none;margin:16px 0 0;padding:0;border-top:1px solid var(--rule);max-width:46em}
+.facts li{padding:10px 0;border-bottom:1px solid var(--rule);font-size:16px}
+.src{display:block;font-size:13.5px;line-height:1.45;letter-spacing:.02em;color:var(--soft);margin-top:4px}
+.src .lab{font-weight:500;letter-spacing:.12em;text-transform:uppercase;font-size:12px;margin-right:6px}
+
+/* the question to take back */
+.question{background:var(--panel);padding:clamp(56px,8vw,112px) 0}
+.question .lede{color:var(--soft);max-width:var(--col)}
+.doors{display:grid;gap:12px;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:36px}
+@media (max-width:900px){.doors{grid-template-columns:1fr}}
+.door{background:var(--bg);border:1px solid var(--rule);padding:22px 22px 24px}
+.door .nm{display:block;font-family:var(--serif);font-size:28px;line-height:1.1;margin-bottom:6px}
+.door .pc{display:block;font:500 12px/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--soft);margin-bottom:10px}
+.door .ds{margin:0 0 4px}
+.door .risk{margin:14px 0 0;font-size:15px}
+.door .risk b{font-weight:500}
+</style>
+</head>
+<body>
+<a class="skip" href="#takeaways">Skip to the takeaways</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="https://profjulien.ai"><span class="at">@</span>profjulien.ai</a>
+    <nav aria-label="Sections">
+      <a href="#takeaways">Takeaways</a>
+      <a href="#sources">Sources</a>
+      <a href="#work">Work with me</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <p class="eyebrow">Entrepreneurship &amp; innovation in Asia · after the masterclass</p>
+      <h1 id="hero-title">You asked for the slides. Here is what to keep.</h1>
+      <p class="lede">Slides remind you what was said. This page keeps what matters: six takeaways, the numbers behind them with their sources, and one question for your company. Five minutes.</p>
+      <div class="rule220" aria-hidden="true"></div>
+      <div class="ctas">
+        <a class="btn primary" href="#takeaways">Read the takeaways →</a>
+        <a class="btn" href="#sources">Check the sources</a>
+        <a class="btn" href="#work">Work with me</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="takeaways" id="takeaways" aria-labelledby="tk-title">
+    <div class="wrap">
+      <p class="eyebrow">Key takeaways</p>
+      <h2 id="tk-title">Six things worth remembering</h2>
+      <ol class="tk-list" id="tk-list"></ol>
+      <noscript><p>The takeaways and their sources need JavaScript. Turn it on, or write to jsalanave@essec.edu.</p></noscript>
+    </div>
+  </section>
+
+  <section class="question" id="question" aria-labelledby="q-title">
+    <div class="wrap">
+      <p class="eyebrow">A question to take back</p>
+      <h2 id="q-title">China overbuilds. Southeast Asia adapts. India builds rails. Europe: ?</h2>
+      <p class="lede">China’s survivors are reaching your sector, as competitors, suppliers or partners. Asia offers three precedents. Which one is your company’s?</p>
+      <div class="doors" id="doors"></div>
+    </div>
+  </section>
+
+  <section class="sources" id="sources" aria-labelledby="sources-title">
+    <div class="wrap">
+      <p class="eyebrow">Sources</p>
+      <h2 id="sources-title">Every claim, and where it came from</h2>
+      <p class="intro">Figures as of October 2026, when the session ran. Prices, tariffs and trade truces move faster than this page, so check the date before you quote one. Where a source has no link here, it is named so you can find it.</p>
+      <div id="srcgroups"></div>
+    </div>
+  </section>
+
+  <section class="work" id="work" aria-labelledby="work-title">
+    <div class="wrap">
+      <p class="eyebrow">Work with me</p>
+      <h2 id="work-title">Disagree with me. Better, send data.</h2>
+      <p class="lede">Questions, objections and better numbers are all welcome.</p>
+      <div class="rows">
+        <div class="row"><span class="k">Email</span><span class="v"><a href="mailto:jsalanave@essec.edu">jsalanave@essec.edu</a></span></div>
+        <div class="row"><span class="k">Web</span><span class="v"><a href="https://profjulien.ai">profjulien.ai</a></span></div>
+        <div class="row"><span class="k">Edge of the Map</span><span class="v"><a href="https://chat.whatsapp.com/KKBJ5EoMujY5mggsrexyl6" target="_blank" rel="noopener">Join my WhatsApp community →</a><span class="vsub">Ideas, practices and tools for navigating uncertainty in the age of AI.</span></span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="mark" href="https://profjulien.ai"><span class="at">@</span>profjulien.ai</a>
+    <span>Julien Salanave · masterclass for Executive MBA cohorts at ESSEC Business School, Singapore</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---------- Sources: one entry per claim. Links come from the research notes only. ---------- */
+  var SRC = {
+    imf: { g: 'china', c: 'China’s augmented public debt: 126.6% of GDP in 2025, projected 153.7% by 2030. Prices are falling: the GDP deflator was −0.7% in 2025.',
+      s: [['IMF, 2025 Article IV consultation with China, 2026-02-18', 'https://www.imf.org/en/News/Articles/2026/02/18/pr-26053-china-imf-executive-board-concludes-2025-article-iv-consultation']] },
+    wdi: { g: 'china', c: 'Household consumption: 40% of China’s GDP in 2024. US 68%, EU 53%, world 57%.',
+      s: [['World Bank, World Development Indicators (2024 data)']] },
+    csis: { g: 'china', c: 'China’s EV makers received $231bn in subsidies of various kinds, 2009–2023. US: $80bn.',
+      s: [['CSIS']] },
+    delivery: { g: 'china', c: 'The instant-commerce price war: Meituan, Alibaba and JD’s combined adjusted net profit fell from ¥62.6bn to ¥0.1bn, Q3 2024 to Q3 2025.',
+      s: [['Meituan, Alibaba and JD quarterly results']] },
+    govcn: { g: 'china', c: 'The state is now the dominant limited partner: a national venture guidance fund launched in December 2025, with a target of up to RMB1trn, a tenth of it central money.',
+      s: [['gov.cn, 2025-12-26', 'https://english.www.gov.cn/news/202512/26/content_WS694e4e56c6d00ca5f9a08486.html'], ['Yicai', 'https://www.yicaiglobal.com/news/china-launches-cny1-trillion-venture-capital-guidance-fund-to-back-hard-technology']] },
+    manus: { g: 'china', c: 'Beijing blocked Meta’s ~$2bn purchase of Manus, an AI start-up founded in China and moved to Singapore.',
+      s: [['AP, 2026-04-27', 'https://ny1.com/nyc/all-boroughs/ap-top-news/2026/04/27/china-blocks-meta-from-acquiring-ai-startup-manus']] },
+    ifr: { g: 'china', c: '~59% of the world’s new industrial robots went to China in 2025, yet China ranks 22nd in robot density: 166 per 10,000 workers.',
+      s: [['IFR, World Robotics 2026, 2026-09-24', 'https://ifr.org/downloads/press_docs/EN-2026-SEP-24-IFR_Press_Release_WR-CHINA.pdf'], ['IFR robot density, 2026-04-08', 'https://ifr.org/ifr-press-releases/robot-density-surges-in-europe-asia-and-americas']] },
+    hai: { g: 'ai', c: 'Alibaba’s Qwen overtook Meta’s Llama as the most-downloaded model family on Hugging Face.',
+      s: [['Stanford HAI and DigiChina, “Beyond DeepSeek”', 'https://hai.stanford.edu/assets/files/hai-digichina-issue-brief-beyond-deepseek-chinas-diverse-open-weight-ai-ecosystem-policy-implications.pdf']] },
+    rev: { g: 'ai', c: 'China’s six leading AI firms earn about a tenth of what OpenAI and Anthropic earn.',
+      s: [['Epoch AI', 'https://epoch.ai/publications/how-do-chinese-ai-companies-make-money'], ['Rhodium Group via Invezz, 2026-09-17', 'https://invezz.com/news/2026/09/17/chinese-ai-models-soar-in-value-but-make-just-10-of-openai-and-anthropics-revenue/']] },
+    airbnb: { g: 'ai', c: 'Airbnb’s CEO says its customer-service agent relies “a lot” on Alibaba’s Qwen.',
+      s: [['Bloomberg interview, Oct 2025, via Silicon UK', 'https://www.silicon.co.uk/e-innovation/artificial-intelligence/airbnb-alibaba-ai-627141']] },
+    chatgptin: { g: 'ai', c: 'India has 100M weekly ChatGPT users, its second market after the US.',
+      s: [['TechCrunch, 2026-02-15', 'https://www.techcrunch.com/2026/02/15/india-has-100m-weekly-active-chatgpt-users-sam-altman-says/']] },
+    dsa: { g: 'sea', c: 'Southeast Asian start-ups raised $7.25bn in H1 2026, but one data-centre round, DayOne’s, was 62% of it.',
+      s: [['DealStreetAsia', 'https://www.dealstreetasia.com/?p=496183'], ['e27, 2026-09-24', 'https://e27.co/sea-startup-funding-jumps-to-us7-25b-but-most-founders-are-still-waiting-20260924/']] },
+    mixue: { g: 'sea', c: 'Mixue closed underperforming stores in Indonesia and Vietnam in 2025.',
+      s: [['KrASIA', 'https://kr-asia.com/mixue-trims-abroad-doubles-down-at-home-and-brews-up-lucky-cups-rise']] },
+    mixuen: { g: 'sea', c: 'Mixue had ~64,000 stores at 30 June 2026, more than McDonald’s (~45,000).',
+      s: [['Mixue interim results, HKEX, 2026-08-27', 'https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0827/2026082700177.pdf'], ['McDonald’s Q2 2026 results', 'https://mcdonalds.mediaroom.com/2026-08-04-McDONALDS-REPORTS-SECOND-QUARTER-2026-RESULTS']] },
+    asean: { g: 'sea', c: 'China Plus One is small for China, big for Southeast Asia: China’s 2024 investment into ASEAN ($34bn) was under 1% of the value its own factories add in a year.',
+      s: [['ASEAN Investment Report 2025 (ASEAN Secretariat and UNCTAD); World Bank WDI']] },
+    blume: { g: 'india', c: 'India 1: about 140M people with money to spend. India 2: about 300M. India 3: about 1bn with almost no discretionary spending.',
+      s: [['Blume Ventures, Indus Valley Annual Report 2025', 'https://blume.vc/reports/indus-valley-annual-report-2025'], ['Business Standard, 2025-02-28', 'https://www.business-standard.com/india-news/india-wealth-gap-consumption-study-2025-blume-125022800468_1.html']] },
+    trade: { g: 'india', c: 'India buys seven times what it sells to China: a $112bn goods deficit in FY2025-26.',
+      s: [['India Commerce Ministry, FY2025-26']] },
+    shieldin: { g: 'india', c: 'India’s shield: it banned hundreds of Chinese apps (2020–22) and makes Chinese investors seek Delhi’s approval (Press Note 3, eased on 2026-03-10).',
+      s: [['Parliament reply, 2022 (app bans)'], ['DPIIT and PIB, 2026-03-10 (Press Note 3)']] },
+    iphone: { g: 'india', c: 'About a quarter of iPhones are now assembled in India, from Chinese parts and know-how.',
+      s: [['Bloomberg Government, March 2026', 'https://news.bgov.com/international-trade/apple-now-makes-about-25-of-iphones-in-india-after-china-pivot'], ['Bloomberg, 2025-07-02, on Chinese engineers recalled from Foxconn’s Indian plants']] },
+    zinnov: { g: 'india', c: 'India’s 2,117 global capability centres employ 2.36M people and earn about $98bn, more than TCS, Infosys, HCLTech and Wipro combined (~$76bn).',
+      s: [['Nasscom-Zinnov, India GCC Landscape 2026', 'https://zinnov.com/centers-of-excellence/zinnov-nasscom-india-gcc-landscape-2026-report/'], ['company FY26 results']] },
+    temu: { g: 'europe', c: 'The European Commission fined Temu €200m under the Digital Services Act.',
+      s: [['Slaughter and May, 2026-05-28', 'https://thelens.slaughterandmay.com/post/102n15m/european-commission-fines-temu-200-million-under-the-dsa']] },
+    iqvia: { g: 'europe', c: 'About 40% of the drug assets Big Pharma licensed in during 2025 had a Chinese licensor, up from under 30% in 2024.',
+      s: [['IQVIA, January 2026', 'https://www.iqvia.com/locations/emea/blogs/2026/01/biopharma-m-and-a-outlook-for-2026']] },
+    gsk: { g: 'europe', c: 'GSK agreed to pay Hengrui up to $12bn for a multi-programme pact.',
+      s: [['BioSpace, July 2025', 'https://www.biospace.com/business/gsk-bets-up-to-12b-for-multi-program-cancer-pact-with-hengrui']] },
+    vw: { g: 'europe', c: 'Volkswagen builds its new China EVs on an electrical architecture co-developed with XPeng.',
+      s: [['Volkswagen Group', 'https://www.volkswagen-group.com/en/articles/smart-vehicles-at-china-speed-volkswagen-develops-high-performance-ee-architecture-for-electric-vehicles-in-china-with-xpeng-18335'], ['CarNewsChina, 2026-01-29', 'https://carnewschina.com/2026/01/29/volkswagen-starts-production-of-xpeng-co-developed-cea-architecture-five-new-models-due-in-2026/']] },
+    merics: { g: 'read', c: 'Hungary was the top destination for Chinese investment in Europe in 2025.',
+      s: [['MERICS and Rhodium Group, Chinese FDI in Europe, 2026 update', 'https://merics.org/sites/default/files/2026-05/MERICS-Rhodium-Group-COFDI-Update-2026.pdf']] },
+    fed: { g: 'read', c: '“China Shock 2.0”: how China’s current export surge differs from the early 2000s.',
+      s: [['Federal Reserve, FEDS Notes, 2026-05-29', 'https://www.federalreserve.gov/econres/notes/feds-notes/china-shock-2-0-how-china-ongoing-export-surge-differs-from-the-early-2000s-20260529.html']] },
+    lerner: { g: 'read', c: 'China’s start-up models increasingly inspire start-ups across the world.',
+      s: [['Lerner, Liu, Moscona and Yang, NBER working paper 32193 (revised February 2026)', 'https://www.nber.org/papers/w32193']] },
+    fortune: { g: 'read', c: '“Singapore-washing”: Singapore’s role as a hub for Chinese founders, under strain.',
+      s: [['Fortune, 2026-03-09', 'https://fortune.com/2026/03/09/singapore-washing-us-china-shein-manus/']] },
+    wang: { g: 'read', c: 'China as an engineering state, with the upsides and the bill.',
+      s: [['Dan Wang, Breakneck (book)']] },
+    chan: { g: 'read', c: 'The mechanism behind involution and overcapacity.',
+      s: [['Kyle Chan, High Capacity']] },
+    ding: { g: 'read', c: 'The counter-thesis: diffusion beats invention.',
+      s: [['Jeffrey Ding, Technology and the Rise of Great Powers (book)']] }
+  };
+  var GROUPS = [['china', 'China'], ['ai', 'AI'], ['sea', 'Southeast Asia'], ['india', 'India'], ['europe', 'China in Europe'], ['read', 'Further reading']];
+
+  /* ---------- The six takeaways: the conclusions delivered in class ---------- */
+  var TAKEAWAYS = [
+    { key: true, h: 'China makes more than it can sell. The rest of Asia wants more than it can afford.',
+      p: 'China’s surplus has to leave home, and most of Asia cannot pay for China-style models. Where the two meet is where your next competitor comes from.',
+      f: ['wdi', 'imf'] },
+    { h: 'China is a paradox: state capitalism and private hypercompetition hold at the same time.',
+      p: 'The state picks the sectors, funds them and can stop an exit. Inside those sectors, private firms fight without mercy.',
+      f: ['govcn', 'manus'] },
+    { h: 'Involution: price wars at home, survivors abroad.',
+      p: 'Subsidies created too many players and price wars thinned them out. Beijing will not fix it by lifting demand at home, so the survivors export.',
+      f: ['csis', 'delivery'] },
+    { h: 'China makes more intelligence than it can sell, so it gives the models away.',
+      p: 'Open-weight models are cheap, everywhere, and paid for elsewhere. China also automates fastest, from a low base.',
+      f: ['hai', 'rev', 'ifr'] },
+    { h: 'Southeast Asia: 700 million is a misleading number.',
+      p: 'Only a thin top layer can pay for China-style models. Investors noticed, and even China’s cheapest model met the ceiling.',
+      f: ['dsa', 'mixue', 'asean'] },
+    { h: 'India fixed the plumbing, not the purchasing power.',
+      p: 'Same ceiling as Southeast Asia, rising faster. India shields itself from China’s surplus, and the shield leaks. It uses more intelligence than it can pay for, so others give it away.',
+      f: ['blume', 'trade', 'chatgptin'] }
+  ];
+
+  var DOORS = [
+    { n: 'Open the door', p: 'Southeast Asia’s way', d: 'Sell into the ceiling. Build a cheaper model for Asia’s middle class, run from a regional hub.',
+      f: [['Even China’s cheapest model hits the ceiling. Mixue, ~64,000 stores, still closed underperforming ones in Indonesia and Vietnam.', ['mixuen', 'mixue']]],
+      r: 'Purchasing power. The ceiling is real, and China’s survivors are already selling beneath it.' },
+    { n: 'Shield and build', p: 'India’s way', d: 'Defend your home market, and build the capability you would otherwise buy from China.',
+      f: [['India shields: it banned Chinese apps and screens Chinese capital. Yet it buys seven times what it sells to China.', ['shieldin', 'trade']],
+          ['Europe has a shield too, and uses it: a €200m fine for Temu.', ['temu']],
+          ['The build half: 2,117 capability centres in India, ~$98bn a year.', ['zinnov']]],
+      r: 'Shields leak. About a quarter of iPhones are assembled in India, from Chinese parts.', rf: ['iphone'] },
+    { n: 'Partner and learn', p: 'China’s way, in reverse', d: 'License, co-develop or build on Chinese technology. Learn faster than you pay.',
+      f: [['Pharma: GSK–Hengrui, up to $12bn. About 40% of Big Pharma’s in-licensed assets now have a Chinese licensor.', ['gsk', 'iqvia']],
+          ['AI: Airbnb’s customer service runs “a lot” on Alibaba’s Qwen.', ['airbnb']],
+          ['Autos: Volkswagen’s China EVs run on an architecture co-developed with XPeng.', ['vw']]],
+      r: 'Dependency, and a state that can step in. Ask Manus.', rf: ['manus'] }
+  ];
+
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (ch) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]; }); }
+  function links(ids) {
+    var parts = [];
+    ids.forEach(function (id) {
+      SRC[id].s.forEach(function (x) {
+        parts.push(x[1] ? '<a href="' + esc(x[1]) + '" target="_blank" rel="noopener">' + esc(x[0]) + '</a>' : esc(x[0]));
+      });
+    });
+    return parts.join('; ');
+  }
+  function srcLine(ids) { return '<span class="src"><span class="lab">Source</span>' + links(ids) + '</span>'; }
+  function factList(items) {
+    if (!items.length) return '';
+    return '<ul class="facts">' + items.map(function (it) {
+      var text = typeof it === 'string' ? SRC[it].c : it[0];
+      var ids = typeof it === 'string' ? [it] : it[1];
+      return '<li>' + esc(text) + srcLine(ids) + '</li>';
+    }).join('') + '</ul>';
+  }
+
+  document.getElementById('tk-list').innerHTML = TAKEAWAYS.map(function (t) {
+    return '<li class="tk' + (t.key ? ' key' : '') + '"><div><h3>' + esc(t.h) + '</h3><p>' + esc(t.p) + '</p>' + factList(t.f) + '</div></li>';
+  }).join('');
+
+  document.getElementById('doors').innerHTML = DOORS.map(function (d) {
+    return '<div class="door"><span class="nm">' + esc(d.n) + '</span><span class="pc">' + esc(d.p) + '</span><p class="ds">' + esc(d.d) + '</p>' +
+      factList(d.f) + '<p class="risk"><b>Main risk.</b> ' + esc(d.r) + '</p>' + (d.rf ? srcLine(d.rf) : '') + '</div>';
+  }).join('');
+
+  document.getElementById('srcgroups').innerHTML = GROUPS.map(function (g, gi) {
+    var ids = Object.keys(SRC).filter(function (id) { return SRC[id].g === g[0]; });
+    if (!ids.length) return '';
+    return '<details class="grp"' + (gi === 0 ? ' open' : '') + '><summary><h3>' + esc(g[1]) + '</h3><span class="n">' + ids.length + ' sources</span></summary><ul class="srclist">' +
+      ids.map(function (id) { return '<li><span class="cl">' + esc(SRC[id].c) + '</span><span class="wh">' + links([id]) + '</span></li>'; }).join('') + '</ul></details>';
+  }).join('');
+})();
+</script>
+</body>
+</html>
