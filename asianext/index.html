@@ -71,6 +71,15 @@ p{margin:0 0 1em}
 .btn.quiet:hover{background:transparent;text-decoration:underline;text-decoration-color:var(--accent)}
 .btn[disabled]{opacity:.45;cursor:default}
 
+/* further reading */
+.fgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 40px;margin-top:36px}
+@media (max-width:900px){.fgrid{grid-template-columns:1fr}}
+.fgrp h3{font-size:clamp(22px,1vw + 16px,28px);line-height:1.15;padding-bottom:12px;border-bottom:2px solid var(--pine);margin-bottom:4px}
+.flist{list-style:none;margin:0;padding:0}
+.flist li{display:flex;flex-direction:column;gap:3px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.flist .ft{font-family:var(--serif);font-size:20px;line-height:1.25}
+.flist .fw{font-size:14px;color:var(--soft)}
+.flist .fy{font-size:15.5px;line-height:1.45}
 /* sources */
 .sources{padding:clamp(56px,8vw,112px) 0}
 .sources .intro{color:var(--soft);max-width:var(--col)}
@@ -153,7 +162,7 @@ footer .mark .at{color:var(--at-on-dark)}
     <a class="mark" href="https://profjulien.ai"><span class="at">@</span>profjulien.ai</a>
     <nav aria-label="Sections">
       <a href="#takeaways">Takeaways</a>
-      <a href="#sources">Sources</a>
+      <a href="#further">Further reading</a>
       <a href="#work">Work with me</a>
     </nav>
   </div>
@@ -168,7 +177,7 @@ footer .mark .at{color:var(--at-on-dark)}
       <div class="rule220" aria-hidden="true"></div>
       <div class="ctas">
         <a class="btn primary" href="#takeaways">Read the takeaways →</a>
-        <a class="btn" href="#sources">Check the sources</a>
+        <a class="btn" href="#further">Further reading</a>
         <a class="btn" href="#work">Work with me</a>
       </div>
     </div>
@@ -192,12 +201,36 @@ footer .mark .at{color:var(--at-on-dark)}
     </div>
   </section>
 
-  <section class="sources" id="sources" aria-labelledby="sources-title">
+  <section class="sources" id="further" aria-labelledby="further-title">
     <div class="wrap">
-      <p class="eyebrow">Sources</p>
-      <h2 id="sources-title">Every claim, and where it came from</h2>
-      <p class="intro">Figures as of October 2026, when the session ran. Prices, tariffs and trade truces move faster than this page, so check the date before you quote one. Where a source has no link here, it is named so you can find it.</p>
-      <div id="srcgroups"></div>
+      <p class="eyebrow">Further reading, listening and watching</p>
+      <h2 id="further-title">To go further</h2>
+      <div class="fgrid">
+        <div class="fgrp"><h3>Read</h3>
+          <ul class="flist">
+          <li><span class="ft">Dan Wang, <i>Breakneck: China’s Quest to Engineer the Future</i></span><span class="fw">W. W. Norton, 2025</span><span class="fy">The engineering-state argument behind the China section: why China builds so fast, and what it costs.</span></li>
+          <li><span class="ft"><a href="https://hai.stanford.edu/assets/files/hai-digichina-issue-brief-beyond-deepseek-chinas-diverse-open-weight-ai-ecosystem-policy-implications.pdf" target="_blank" rel="noopener">Beyond DeepSeek</a></span><span class="fw">Stanford HAI and DigiChina</span><span class="fy">How China’s open-weight AI models spread, and what that means for the companies that build on them.</span></li>
+          <li><span class="ft"><a href="https://interconnected.blog/chinese-open-source-a-definitive-history/" target="_blank" rel="noopener">Chinese Open Source: A Definitive History</a></span><span class="fw">Kevin Xu, Interconnected, March 2026</span><span class="fy">How Chinese tech firms came to give their AI models away.</span></li>
+          <li><span class="ft"><a href="https://blume.vc/reports/indus-valley-annual-report-2025" target="_blank" rel="noopener">Indus Valley Annual Report 2025</a></span><span class="fw">Blume Ventures</span><span class="fy">Where India 1, 2 and 3 come from: who in India can pay, and for what.</span></li>
+          <li><span class="ft"><a href="https://blog.google/around-the-globe/google-asia/sea-economy-2025/" target="_blank" rel="noopener">e-Conomy SEA 2025</a></span><span class="fw">Google, Temasek and Bain</span><span class="fy">The yearly baseline on Southeast Asia’s digital economy.</span></li>
+          <li><span class="ft"><a href="https://fortune.com/2026/03/09/singapore-washing-us-china-shein-manus/" target="_blank" rel="noopener">Singapore-washing</a></span><span class="fw">Fortune, March 2026</span><span class="fy">Why moving a Chinese start-up to Singapore no longer settles where it belongs. Manus is the case.</span></li>
+          </ul></div>
+        <div class="fgrp"><h3>Listen and watch</h3>
+          <ul class="flist">
+          <li><span class="ft"><a href="https://chinapower.csis.org/podcasts/chinas-quest-to-engineer-the-future/" target="_blank" rel="noopener">China’s Quest to Engineer the Future</a></span><span class="fw">ChinaPower podcast, CSIS, with Dan Wang</span><span class="fy">Dan Wang explains Breakneck in a half-hour interview.</span></li>
+          <li><span class="ft"><a href="https://www.gzeromedia.com/podcast/gzero-world-podcast/china-engineering-state-dan-wang" target="_blank" rel="noopener">China has become an engineering state</a></span><span class="fw">GZERO World, Ian Bremmer with Dan Wang</span><span class="fy">Dan Wang and Ian Bremmer on what the engineering state means for the US–China relationship.</span></li>
+          <li><span class="ft"><a href="https://www.chinatalk.media/p/tech-and-the-rise-and-fall-of-great" target="_blank" rel="noopener">Technology and the rise and fall of great powers</a></span><span class="fw">ChinaTalk, with Jeffrey Ding</span><span class="fy">Why spreading a technology widely can matter more than inventing it first.</span></li>
+          <li><span class="ft"><a href="https://www.sinicapodcast.com/" target="_blank" rel="noopener">Sinica Podcast</a></span><span class="fw">Kaiser Kuo, weekly</span><span class="fy">Conversations about China with journalists, scholars and people doing business there.</span></li>
+          <li><span class="ft"><a href="https://podcasts.apple.com/us/podcast/analyse-asia-with-bernard-leong/id914868245" target="_blank" rel="noopener">Analyse Asia</a></span><span class="fw">Bernard Leong, from Singapore</span><span class="fy">Technology and business across Asia, with the founders and executives building them.</span></li>
+          <li><span class="ft"><a href="https://www.youtube.com/@Asianometry" target="_blank" rel="noopener">Asianometry</a></span><span class="fw">Jon Y, on YouTube</span><span class="fy">Video essays on the business and technology history of Asia, from TSMC to Indonesia’s conglomerates.</span></li>
+          </ul></div>
+        <div class="fgrp"><h3>Follow</h3>
+          <ul class="flist">
+          <li><span class="ft"><a href="https://www.highcapacity.org/" target="_blank" rel="noopener">High Capacity</a></span><span class="fw">Kyle Chan</span><span class="fy">China’s industrial policy, explained by a Brookings fellow who studies it.</span></li>
+          <li><span class="ft"><a href="https://sinocism.com/" target="_blank" rel="noopener">Sinocism</a></span><span class="fw">Bill Bishop</span><span class="fy">A daily read on Chinese politics, policy and the economy.</span></li>
+          <li><span class="ft"><a href="https://interconnected.blog/" target="_blank" rel="noopener">Interconnected</a></span><span class="fw">Kevin Xu</span><span class="fy">Technology, AI and geopolitics between the US and China.</span></li>
+          </ul></div>
+      </div>
     </div>
   </section>
 
@@ -276,22 +309,7 @@ footer .mark .at{color:var(--at-on-dark)}
       s: [['BioSpace, July 2025', 'https://www.biospace.com/business/gsk-bets-up-to-12b-for-multi-program-cancer-pact-with-hengrui']] },
     vw: { g: 'europe', c: 'Volkswagen builds its new China EVs on an electrical architecture co-developed with XPeng.',
       s: [['Volkswagen Group', 'https://www.volkswagen-group.com/en/articles/smart-vehicles-at-china-speed-volkswagen-develops-high-performance-ee-architecture-for-electric-vehicles-in-china-with-xpeng-18335'], ['CarNewsChina, 2026-01-29', 'https://carnewschina.com/2026/01/29/volkswagen-starts-production-of-xpeng-co-developed-cea-architecture-five-new-models-due-in-2026/']] },
-    merics: { g: 'read', c: 'Hungary was the top destination for Chinese investment in Europe in 2025.',
-      s: [['MERICS and Rhodium Group, Chinese FDI in Europe, 2026 update', 'https://merics.org/sites/default/files/2026-05/MERICS-Rhodium-Group-COFDI-Update-2026.pdf']] },
-    fed: { g: 'read', c: '“China Shock 2.0”: how China’s current export surge differs from the early 2000s.',
-      s: [['Federal Reserve, FEDS Notes, 2026-05-29', 'https://www.federalreserve.gov/econres/notes/feds-notes/china-shock-2-0-how-china-ongoing-export-surge-differs-from-the-early-2000s-20260529.html']] },
-    lerner: { g: 'read', c: 'China’s start-up models increasingly inspire start-ups across the world.',
-      s: [['Lerner, Liu, Moscona and Yang, NBER working paper 32193 (revised February 2026)', 'https://www.nber.org/papers/w32193']] },
-    fortune: { g: 'read', c: '“Singapore-washing”: Singapore’s role as a hub for Chinese founders, under strain.',
-      s: [['Fortune, 2026-03-09', 'https://fortune.com/2026/03/09/singapore-washing-us-china-shein-manus/']] },
-    wang: { g: 'read', c: 'China as an engineering state, with the upsides and the bill.',
-      s: [['Dan Wang, Breakneck (book)']] },
-    chan: { g: 'read', c: 'The mechanism behind involution and overcapacity.',
-      s: [['Kyle Chan, High Capacity']] },
-    ding: { g: 'read', c: 'The counter-thesis: diffusion beats invention.',
-      s: [['Jeffrey Ding, Technology and the Rise of Great Powers (book)']] }
   };
-  var GROUPS = [['china', 'China'], ['ai', 'AI'], ['sea', 'Southeast Asia'], ['india', 'India'], ['europe', 'China in Europe'], ['read', 'Further reading']];
 
   /* ---------- The six takeaways: the conclusions delivered in class ---------- */
   var TAKEAWAYS = [
@@ -360,12 +378,6 @@ footer .mark .at{color:var(--at-on-dark)}
       factList(d.f) + '<p class="risk"><b>Main risk.</b> ' + esc(d.r) + '</p>' + (d.rf ? srcLine(d.rf) : '') + '</div>';
   }).join('');
 
-  document.getElementById('srcgroups').innerHTML = GROUPS.map(function (g, gi) {
-    var ids = Object.keys(SRC).filter(function (id) { return SRC[id].g === g[0]; });
-    if (!ids.length) return '';
-    return '<details class="grp"' + (gi === 0 ? ' open' : '') + '><summary><h3>' + esc(g[1]) + '</h3><span class="n">' + ids.length + ' sources</span></summary><ul class="srclist">' +
-      ids.map(function (id) { return '<li><span class="cl">' + esc(SRC[id].c) + '</span><span class="wh">' + links([id]) + '</span></li>'; }).join('') + '</ul></details>';
-  }).join('');
 })();
 </script>
 </body>
