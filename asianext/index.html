@@ -6,7 +6,7 @@
 <title>Asia masterclass takeaways — Prof Julien Salanave</title>
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://profjulien.ai/asianext/">
-<meta name="description" content="Entrepreneurship and innovation in Asia, a masterclass by Julien Salanave at ESSEC Business School, Singapore: the key takeaways from the session, with further reading.">
+<meta name="description" content="Entrepreneurship and innovation in Asia, a masterclass by Julien Salanave at ESSEC Business School, Singapore: key takeaways from the session with further resources.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&family=Outfit:wght@300..600&display=swap" rel="stylesheet">
@@ -126,6 +126,8 @@ footer .mark .at{color:var(--at-on-dark)}
 }
 
 /* takeaways */
+.tk-head{font-family:var(--sans);font-weight:500;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin:48px 0 0}
+.tk-head + .tk-list{margin-top:16px}
 .takeaways{padding:clamp(56px,8vw,112px) 0;border-top:1px solid var(--rule)}
 .takeaways h2,.question h2{font-size:clamp(32px,3.4vw + 12px,56px);line-height:1.06;margin-bottom:20px}
 .tk-list{list-style:none;margin:40px 0 0;padding:0;counter-reset:tk}
@@ -162,8 +164,8 @@ footer .mark .at{color:var(--at-on-dark)}
     <a class="mark" href="https://profjulien.ai"><span class="at">@</span>profjulien.ai</a>
     <nav aria-label="Sections">
       <a href="#takeaways">Takeaways</a>
-      <a href="#further">Further reading</a>
-      <a href="#work">Contact</a>
+      <a href="#further">Further resources</a>
+      <a href="#work">Keep in touch</a>
     </nav>
   </div>
 </header>
@@ -173,12 +175,12 @@ footer .mark .at{color:var(--at-on-dark)}
     <div class="wrap">
       <p class="eyebrow">Masterclass · ESSEC Business School, Singapore</p>
       <h1 id="hero-title">Entrepreneurship &amp; innovation in Asia</h1>
-      <p class="lede">The key takeaways from the session, with further reading.</p>
+      <p class="lede">Key takeaways from the session with further resources.</p>
       <div class="rule220" aria-hidden="true"></div>
       <div class="ctas">
         <a class="btn primary" href="#takeaways">Key takeaways</a>
-        <a class="btn" href="#further">Further reading</a>
-        <a class="btn" href="#work">Contact</a>
+        <a class="btn" href="#further">Further resources</a>
+        <a class="btn" href="#work">Keep in touch</a>
       </div>
     </div>
   </section>
@@ -186,6 +188,9 @@ footer .mark .at{color:var(--at-on-dark)}
   <section class="takeaways" id="takeaways" aria-labelledby="tk-title">
     <div class="wrap">
       <h2 id="tk-title">Key takeaways</h2>
+      <h3 class="tk-head">The TLDR version of entrepreneurship</h3>
+      <ol class="tk-list" id="tk-tldr"></ol>
+      <h3 class="tk-head">China, Southeast Asia and India</h3>
       <ol class="tk-list" id="tk-list"></ol>
       <noscript><p>The takeaways and their sources need JavaScript. Turn it on, or write to jsalanave@essec.edu.</p></noscript>
     </div>
@@ -234,7 +239,7 @@ footer .mark .at{color:var(--at-on-dark)}
 
   <section class="work" id="work" aria-labelledby="work-title">
     <div class="wrap">
-      <h2 id="work-title">Contact</h2>
+      <h2 id="work-title">Keep in touch</h2>
       <p class="lede">For questions about the session, write to me.</p>
       <div class="rows">
         <div class="row"><span class="k">Email</span><span class="v"><a href="mailto:jsalanave@essec.edu">jsalanave@essec.edu</a></span></div>
@@ -308,7 +313,19 @@ footer .mark .at{color:var(--at-on-dark)}
       s: [['Volkswagen Group', 'https://www.volkswagen-group.com/en/articles/smart-vehicles-at-china-speed-volkswagen-develops-high-performance-ee-architecture-for-electric-vehicles-in-china-with-xpeng-18335'], ['CarNewsChina, 2026-01-29', 'https://carnewschina.com/2026/01/29/volkswagen-starts-production-of-xpeng-co-developed-cea-architecture-five-new-models-due-in-2026/']] },
   };
 
-  /* ---------- The six takeaways: the conclusions delivered in class ---------- */
+  /* ---------- The entrepreneurship opener: Julien's own slide lines ---------- */
+  var TLDR = [
+    { h: 'Entrepreneurial skills to navigate uncertainty: courage, resourcefulness and self-discipline.',
+      p: 'The world is chaotic and unpredictable. Making money, being your own boss or changing the world are more likely to be achieved through other means.' },
+    { h: 'How do we discover a problem? Experience, observe, ask.',
+      p: 'Be a user, or become one. Watch what users do, not what you assume. Ask about their problem, not your solution. Then pick the shark over the mosquito: the more painful problem, where the solution is a must-have.' },
+    { h: 'What is initial success in entrepreneurship?',
+      p: 'Early adopters are using the solution to the point they find it indispensable and highly recommend it.' },
+    { h: 'Is entrepreneurship easy or hard?',
+      p: 'Try to make something people need, grow your courage, self-discipline and resourcefulness in the process, try again.' }
+  ];
+
+  /* ---------- The six Asia takeaways: the conclusions delivered in class ---------- */
   var TAKEAWAYS = [
     { key: true, h: 'China makes more than it can sell. The rest of Asia wants more than it can afford.',
       p: 'The masterclass is about what happens where China’s surplus meets the rest of Asia’s purchasing-power ceiling, and what that means for a European company.',
@@ -365,6 +382,10 @@ footer .mark .at{color:var(--at-on-dark)}
       return '<li>' + esc(text) + srcLine(ids) + '</li>';
     }).join('') + '</ul>';
   }
+
+  document.getElementById('tk-tldr').innerHTML = TLDR.map(function (t) {
+    return '<li class="tk"><div><h3>' + esc(t.h) + '</h3><p>' + esc(t.p) + '</p></div></li>';
+  }).join('');
 
   document.getElementById('tk-list').innerHTML = TAKEAWAYS.map(function (t) {
     return '<li class="tk' + (t.key ? ' key' : '') + '"><div><h3>' + esc(t.h) + '</h3><p>' + esc(t.p) + '</p>' + factList(t.f) + '</div></li>';
